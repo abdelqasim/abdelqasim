@@ -32,8 +32,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=abdelqasim&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdelqasim&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 <br/>
 <img src="https://streak-stats.demolab.com?user=abdelqasim&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Contribution streak" />
 
