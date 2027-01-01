@@ -11,10 +11,10 @@
 
 ### About Me
 
-- 🤖 AI Engineer building production systems across **LLM agents, RAG pipelines, real-time computer vision, and trading signal models**
+- 🤖 AI Engineer who ships LLM products and tests where they fail. Co-built [**DocRevisa**](https://docrevisa.com), a live visa-document web app
 - 🎓 AI Engineering graduate — Bahçeşehir University
 - 💼 AI Engineer Intern @ **ROVR** (Zurich, Switzerland), 2025–2026 — LLM pipelines and recruiting automation
-- 📍 Based between **Doha, Qatar** and **Istanbul, Türkiye** — open to relocating to the **Netherlands, Switzerland, or the US**
+- 📍 Based between **Doha, Qatar** and **Istanbul, Türkiye** — open to relocating, including to the **Netherlands, Switzerland, Germany, Sweden or the US**
 - 🔭 Currently focused on LLM agents, retrieval-augmented generation, and MLOps
 - 🤝 Open to collaborating on applied AI projects
 
@@ -43,9 +43,9 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [**whatsapp-style-agent**](https://github.com/abdelqasim/whatsapp-style-agent) | Style-adaptive LLM conversational agent deployed on WhatsApp, with RAG-backed multi-turn memory | Python, n8n, OpenAI API, Qdrant, Haystack 2.x |
-| [**HVACC**](https://github.com/abdelqasim/HVACC) | HVAC fault detection platform — LightGBM classifier (90.9% accuracy) served via FastAPI, tracked with MLflow | Python, LightGBM, FastAPI, MLflow, Docker |
-| [**lstm-xgb-trading-signals**](https://github.com/abdelqasim/lstm-xgb-trading-signals) | Hybrid LSTM + XGBoost trading signal generator for BTC/USDT, with a live Streamlit dashboard | Python, TensorFlow, XGBoost, Streamlit |
-| [**posture-monitor-cnn-gru**](https://github.com/abdelqasim/posture-monitor-cnn-gru) | Real-time posture classification (94% accuracy) using a hybrid CNN-GRU over Mediapipe pose keypoints | Python, TensorFlow, OpenCV, Mediapipe |
-| [**Hybrid-AI-for-Hydroponic-Crop-Analysis**](https://github.com/abdelqasim/Hybrid-AI-for-Hydroponic-Crop-Analysis) | Decision-support pipeline combining CNN features with clustering for hydroponic crop health | Python, scikit-learn, CNN, DBSCAN |
-| [**pca-facial-recognition**](https://github.com/abdelqasim/pca-facial-recognition) | Facial recognition and reconstruction via PCA on CelebA (96.3% variance explained) | Python, NumPy, scikit-learn, OpenCV |
+| [**DocRevisa**](https://docrevisa.com) (co-built with a partner, live) | Visa document checklists from official sources, with in-browser document checking and an LLM assistant | Next.js, TypeScript, PostgreSQL, Claude API, PaddleOCR |
+| [**whatsapp-style-agent**](https://github.com/abdelqasim/whatsapp-style-agent) | Style-adaptive LLM agent on WhatsApp with RAG-backed multi-turn memory (thesis) | Python, n8n, OpenAI API, Qdrant, Haystack 2.x |
+| [**HVACC**](https://github.com/abdelqasim/HVACC) | HVAC fault detection, 84% accuracy on a time-ordered hold-out of simulated data | Python, LightGBM, FastAPI, MLflow, Docker |
+| [**lstm-xgb-trading-signals**](https://github.com/abdelqasim/lstm-xgb-trading-signals) | LSTM + XGBoost signal pipeline for BTC/USDT with a Streamlit dashboard | Python, TensorFlow, XGBoost, Streamlit |
+| [**posture-monitor-cnn-gru**](https://github.com/abdelqasim/posture-monitor-cnn-gru) | Real-time posture classification with a CNN-GRU over Mediapipe keypoints | Python, TensorFlow, OpenCV, Mediapipe |
+| [**Hybrid-AI-for-Hydroponic-Crop-Analysis**](https://github.com/abdelqasim/Hybrid-AI-for-Hydroponic-Crop-Analysis) | Decision-support pipeline combining CNN features with clustering | Python, scikit-learn, CNN, DBSCAN |
